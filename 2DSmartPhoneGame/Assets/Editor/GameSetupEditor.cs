@@ -114,6 +114,16 @@ public class GameSetupEditor : EditorWindow
         Canvas canvas = canvasObj.GetComponent<Canvas>();
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
 
+        // CanvasScalerのスケール設定 (画面解像度に合わせてUIサイズを自動拡大縮小)
+        CanvasScaler scaler = canvasObj.GetComponent<CanvasScaler>();
+        if (scaler != null)
+        {
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1080, 1920);
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
+            scaler.matchWidthOrHeight = 0.5f;
+        }
+
         // EventSystemの作成
         CreateEventSystem();
 
@@ -613,6 +623,16 @@ public class GameSetupEditor : EditorWindow
         Canvas canvas = canvasObj.GetComponent<Canvas>();
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
 
+        // CanvasScalerのスケール設定 (画面解像度に合わせてUIサイズを自動拡大縮小)
+        CanvasScaler scaler = canvasObj.GetComponent<CanvasScaler>();
+        if (scaler != null)
+        {
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1080, 1920);
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
+            scaler.matchWidthOrHeight = 0.5f;
+        }
+
         // EventSystemの作成
         CreateEventSystem();
 
@@ -718,6 +738,16 @@ public class GameSetupEditor : EditorWindow
         GameObject canvasObj = new GameObject("Canvas", typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
         Canvas canvas = canvasObj.GetComponent<Canvas>();
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+
+        // CanvasScalerのスケール設定 (画面解像度に合わせてUIサイズを自動拡大縮小)
+        CanvasScaler scaler = canvasObj.GetComponent<CanvasScaler>();
+        if (scaler != null)
+        {
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1080, 1920);
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
+            scaler.matchWidthOrHeight = 0.5f;
+        }
 
         // EventSystemの作成
         CreateEventSystem();
